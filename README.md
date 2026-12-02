@@ -26,7 +26,7 @@ iris-pca-aop-java/
 
 ## Kullanılan Teknolojiler
 
-- **Java 17** & **Maven**
+- **Java 11** & **Maven**
 - **AspectJ** (`aspectjrt`, `aspectjweaver`, `aspectj-maven-plugin`)
 - **EJML** (`ejml-all`) matris ve özdeğer/özvektör işlemleri için
 
